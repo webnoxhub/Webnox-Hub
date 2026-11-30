@@ -652,17 +652,13 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 [data-anim].in { opacity: 1; transform: translateY(0); }
 
 /* ═══════════ RESPONSIVE ═══════════ */
-@media (min-width: 901px) and (max-width: 1240px) {
-    .nav-links { justify-content: flex-end; gap: 18px; padding-right: 145px; }
+@media (min-width: 1161px) and (max-width: 1280px) {
+    .nav-links { gap: 20px; }
     .nav-links a { font-size: 14px; }
-    /* Logo already links home, so hide Home here to make room */
-    .nav-links a:first-child { display: none; }
 }
-@media (max-width: 900px) {
-    .section { padding: 64px 0; }
-    .page-hero { padding: 112px 0 36px; }
-
-            .nav-links {
+/* Header switches to the hamburger menu below 1160px so the links can stay centred */
+@media (max-width: 1160px) {
+    .nav-links {
         position: fixed; top: 0; left: 0; right: 0; bottom: 0;
         width: 100%; height: 100dvh;
         flex-direction: column; justify-content: center; align-items: stretch;
@@ -713,6 +709,11 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     .nav-links a { font-size: 20px; }
     .hamburger { display: flex; }
     .nav-cta { width: 100%; padding: 14px; }
+}
+@media (max-width: 900px) {
+    .section { padding: 64px 0; }
+    .page-hero { padding: 112px 0 36px; }
+
 
     .process-line { display: none; }
     .process-steps { grid-template-columns: 1fr; gap: 40px; }
@@ -793,7 +794,7 @@ input[type="checkbox"] { width: auto; accent-color: #7c3aed; }
 .footer-grid > div, .contact-grid > * { min-width: 0; }
 .footer-grid a, .contact-item a { overflow-wrap: anywhere; }
 .footer-location { color: var(--text-2); font-size: 14px; padding: 6px 0; }
-@media (max-width: 900px) {
+@media (max-width: 1160px) {
     .nav-links { overflow-y: auto; justify-content: flex-start; }
 }
 @media (max-width: 500px) {

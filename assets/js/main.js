@@ -49,7 +49,7 @@ window.addEventListener('scroll', () => {
 });
 
 if (hamburger && navLinks) {
-    const mobile = window.matchMedia('(max-width: 900px)');
+    const mobile = window.matchMedia('(max-width: 1160px)');
     const setMenu = (open, restoreFocus = false) => {
         hamburger.classList.toggle('active', open);
         hamburger.setAttribute('aria-expanded', String(open));
