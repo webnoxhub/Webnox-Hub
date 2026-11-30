@@ -94,13 +94,13 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .logo img { height: 34px; width: auto; object-fit: contain; transition: height .3s ease; }
 
 .nav-links {
-    display: flex; align-items: center; justify-content: center; gap: 32px;
+    display: flex; align-items: center; justify-content: center; gap: 28px;
     position: absolute; left: 24px; right: 24px; pointer-events: none;
 }
 .nav-links a { pointer-events: auto; }
 .nav-links .nav-cta { position: absolute; right: 0; }
 .nav-links a {
-    font-size: 15px; color: var(--text-2); font-weight: 500;
+    font-size: 17px; color: var(--text-2); font-weight: 500;
     transition: color .2s ease; position: relative;
 }
 .nav-links a:hover, .nav-links a.active { color: var(--cyan); }
@@ -134,7 +134,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); }
 .btn-outline { color: var(--text); border: 1px solid var(--border); width: 100%; }
 .btn-outline:hover { border-color: var(--cyan); color: var(--cyan); background: rgba(0,229,255,0.05); }
-.nav-cta { padding: 10px 22px; font-size: 14px; }
+.nav-cta { padding: 10px 22px; font-size: 16px; }
 .nav-links a.nav-cta, .nav-links a.nav-cta:hover, .nav-links a.nav-cta.active { color: #fff; }
 .navbar.scrolled .nav-cta { padding: 8px 18px; }
 
@@ -796,8 +796,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 /* ═══════════ RESPONSIVE ═══════════ */
 @media (min-width: 1161px) and (max-width: 1280px) {
-    .nav-links { gap: 20px; }
-    .nav-links a { font-size: 14px; }
+    .nav-links { gap: 18px; }
+    .nav-links a { font-size: 16px; }
 }
 /* Header switches to the hamburger menu below 1160px so the links can stay centred */
 @media (max-width: 1160px) {
