@@ -17,3 +17,119 @@
   for = "/assets/images/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# One public URL per page: .html versions redirect to the clean URL (matches canonical and sitemap).
+# thank-you.html is left alone because the contact form posts to /pages/thank-you.html.
+[[redirects]]
+  from = "/pages/about.html"
+  to = "/pages/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/audit.html"
+  to = "/pages/audit"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/blog.html"
+  to = "/pages/blog"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/business-automation.html"
+  to = "/pages/business-automation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/contact.html"
+  to = "/pages/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/ecommerce-development.html"
+  to = "/pages/ecommerce-development"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/paid-ads.html"
+  to = "/pages/paid-ads"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/paid-ads-launch-checklist.html"
+  to = "/pages/paid-ads-launch-checklist"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/pricing.html"
+  to = "/pages/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/process.html"
+  to = "/pages/process"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/saas-products.html"
+  to = "/pages/saas-products"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/seo-optimization.html"
+  to = "/pages/seo-optimization"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/services.html"
+  to = "/pages/services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/shopify-development.html"
+  to = "/pages/shopify-development"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/small-business-website-checklist.html"
+  to = "/pages/small-business-website-checklist"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/website-development.html"
+  to = "/pages/website-development"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/wordpress-development.html"
+  to = "/pages/wordpress-development"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/work.html"
+  to = "/pages/work"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
